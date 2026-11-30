@@ -1,17 +1,15 @@
-#include <stdio.h>
+#include<stdio.h>
 
-int main (){
-    int a = 5;
-    int *puntero = &a;
-    
-    printf("Valor de la "
-    "direccion de a: %d\n", &a);
-    
-    printf("Valor almacenado en la "
-    "direccion de a: %d\n", puntero);
-    
-    printf("Valor que contiene la  "
-    "direccion de a: %d\n", *puntero);
-    
-    return 0;
+int main(){
+	
+int a=5;
+int *puntero= &a;
+
+printf("el valor de a es: %d\n", a);
+
+printf("el vaalor de la direccion de a es: %d\n", &a);
+
+printf("el valor almacenado en la direccion de a es: %d\n",puntero);
+
+printf("el valor que contiene la direccion de a es: %d\n",*puntero);
 }
